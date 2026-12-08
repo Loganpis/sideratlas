@@ -149,5 +149,24 @@
     "title": "THE SPIRAL GALAXY",
     "tag": "no007-v1.0.0",
     "url": "https://github.com/Loganpis/sideratlas/releases/download/no007-v1.0.0/SiderAtlas-No007-The-Spiral-Galaxy-32s-1080x1920.mp4"
+  },
+  {
+    "number": "009",
+    "repo": null,
+    "original_filename": "SiderAtlas-No009-460k-Galaxy-Collision-Exploratory-Provisional.mp4",
+    "sha256": "897519fdf5effeb891eb420b149d422d0fd427d0c88884e85ad1a5bde7ed0629",
+    "bytes": 19527729,
+    "validated_format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "frames": 960,
+      "seconds": 32
+    },
+    "complete_decode_passed": true,
+    "path": "episodes/009-galaxy-collision",
+    "title": "THE GALAXY COLLISION",
+    "tag": "no009-v1.0.0",
+    "url": "https://github.com/Loganpis/sideratlas/releases/download/no009-v1.0.0/SiderAtlas-No009-460k-Galaxy-Collision-Exploratory-Provisional.mp4"
   }
 ]

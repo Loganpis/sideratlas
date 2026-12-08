@@ -1,0 +1,100 @@
+{
+  "sha256": "897519fdf5effeb891eb420b149d422d0fd427d0c88884e85ad1a5bde7ed0629",
+  "bytes": 19527729,
+  "release_tag": "no009-v1.0.0",
+  "original_filename": "SiderAtlas-No009-460k-Galaxy-Collision-Exploratory-Provisional.mp4",
+  "status": "exploratory collisionless gravitational N-body visualization",
+  "production_qualified": false,
+  "isolated_progenitor_qualification_passed": false,
+  "quantitative_convergence_established": false,
+  "source_simulation": "dedicated-merger/resolution-460k/exploratory/C",
+  "source_video": "dedicated-merger/resolution-460k/exploratory/C/reel/SiderAtlas-No009-460k-Galaxy-Collision-Exploratory-Provisional.mp4",
+  "physical_duration_myr": 493.2886035902344,
+  "particles": {
+    "total": 460000,
+    "stellar": 148000,
+    "dark_matter": 312000
+  },
+  "close_passages": 4,
+  "artifact_fingerprints": [
+    {
+      "path": "dedicated-merger/resolution-460k/exploratory/manifest.json",
+      "sha256": "69360d1b02a7956e9e7acc517cfa0d98b3a7721a25e5a3f931d9047478a580ef"
+    },
+    {
+      "path": "dedicated-merger/resolution-460k/exploratory/C/result.json",
+      "sha256": "811ee336d0ee4926d68402efe3e3b0b48ce807f52c4c71860bbf3036f5c0e060"
+    },
+    {
+      "path": "dedicated-merger/resolution-460k/exploratory/C/comparison.json",
+      "sha256": "95487d26f3757af13dec2c94b6efea377eda6328784c9ad7d126cf367e53e580"
+    },
+    {
+      "path": "dedicated-merger/resolution-460k/exploratory/C/reel/render-manifest.json",
+      "sha256": "f99e44085e9ae7f8e1d61166a6e6179fe5fe7a816722820cafb78ee6013b642d"
+    },
+    {
+      "path": "dedicated-merger/resolution-460k/exploratory/C/reel/encoded-quality.json",
+      "sha256": "775c7f0abff3466c31a57ecb9b6edb62735f695d253ee57e40f211d13615debb"
+    }
+  ],
+  "software": {
+    "initial_conditions": "AGAMA",
+    "solver": "patched GADGET-4",
+    "solver_source_revision": "c64a4a2dd3c95fc97f3c1efb4b7287599ea9ea4b",
+    "source_patch_sha256": "22045a90198d87604a319d80750954076804b07d86b3379106216d0690056867",
+    "renderer": "Verified unchanged detail-passage/detail.py C",
+    "python_packages": {
+      "numpy": "1.26.4",
+      "scipy": "1.13.1",
+      "numba": "0.59.1",
+      "h5py": "3.11.0",
+      "pillow": "10.3.0"
+    },
+    "ffmpeg": "ffmpeg version 8.0 Copyright (c) 2000-2025 the FFmpeg developers",
+    "h264_encoder": "libx264"
+  },
+  "video": {
+    "codec": "H.264",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 960,
+    "seconds": 32
+  },
+  "cover": {
+    "source": "Frame decoded directly from the approved MP4",
+    "zero_based_frame": 390,
+    "playback_seconds": 13.0
+  },
+  "references": [
+    {
+      "author": "Eugene Vasiliev",
+      "year": 2019,
+      "title": "AGAMA: Action-based galaxy modelling architecture",
+      "url": "https://arxiv.org/abs/1802.08239",
+      "doi": "10.1093/mnras/sty2672"
+    },
+    {
+      "author": "Volker Springel, Rüdiger Pakmor, Oliver Zier and Martin Reinecke",
+      "year": 2021,
+      "title": "Simulating cosmic structure formation with the GADGET-4 code",
+      "url": "https://arxiv.org/abs/2010.03567",
+      "doi": "10.1093/mnras/stab1855"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "README.md",
+      "sha256": "38f6bc1678c6efe4f47910783e9ee634e57ecf02465bdbe77ac2d7c774903527"
+    },
+    {
+      "path": "instagram-caption.text",
+      "sha256": "09740805f9fb007fab92e0dd83a4a54912ca8a763d4f781f45d86e5118a2e4d3"
+    },
+    {
+      "path": "cover.jpg",
+      "sha256": "a4a46ca889869467e47d7a3161aa643f656a96611dd8206c1d6e9f024e3cce6a"
+    }
+  ]
+}
