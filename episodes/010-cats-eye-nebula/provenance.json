@@ -1,0 +1,205 @@
+{
+  "sha256": "a161880b998762f1b2165f0367558476199e204af06c9163630f0514284c84da",
+  "bytes": 10105863,
+  "selected_model": "B0 through year 288 then B2 to 640, refined optical transfer and camera",
+  "release_tag": "no010-v1.0.0",
+  "original_filename": "SiderAtlas-No010-The-Cats-Eye-Nebula-Refined.mp4",
+  "source_video": "final-production/refinement/movies/SiderAtlas-No010-The-Cats-Eye-Nebula-Refined.mp4",
+  "cover_frame": 959,
+  "source_files": [
+    {
+      "path": ".gitignore",
+      "sha256": "4fe1ae13721ae8879af55b8d8bae32128682a9b3d204424e6a6944439b1f8eec",
+      "bytes": 62
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "5d3c2f688ba9d174dace13d58e3c7eecfad3b1c0e3b51677ad5159e60429c459",
+      "bytes": 2429
+    },
+    {
+      "path": "README.md",
+      "sha256": "c742278f98075cd6ef9ac84b8a1a1f85b86d0c037651e781eba684ed3923e7fb",
+      "bytes": 6216
+    },
+    {
+      "path": "REPRODUCE.md",
+      "sha256": "1b255491095a3bdda26da29d59fb0705919f15443e2264b60e6acee88b757d5e",
+      "bytes": 7419
+    },
+    {
+      "path": "build.sh",
+      "sha256": "fcb3bfa1609cc1d0a62c00ad5335c041800245ac626c91250fc3250b02536713",
+      "bytes": 1365
+    },
+    {
+      "path": "config/B0-faces.csv",
+      "sha256": "fb442f33af9f8b8f5fd87e353c77a212f4fe8a38b595f155ebe88c15e8c8942b",
+      "bytes": 12024
+    },
+    {
+      "path": "config/B2-faces.csv",
+      "sha256": "3eb4294f61e7779adefd3519966e7ac296edce2a9fb52bd3b60a42b9870c0b02",
+      "bytes": 15824
+    },
+    {
+      "path": "config/atomic.json",
+      "sha256": "f9ec7cb352fc006a3a6abcca131d9e88616d0e9e0df933a1773c5b4b5bfba7de",
+      "bytes": 1262
+    },
+    {
+      "path": "config/final40.csv",
+      "sha256": "2d2c1f63f847107a3ce6f0cac6a1200d7e45d628d560383a59f4b9e434cedcf8",
+      "bytes": 2189
+    },
+    {
+      "path": "config/hydro.json",
+      "sha256": "a12685cea5a75c8ffb484ae34eaca8b6b7bf4647a376c727e4cb7a05e8267ea2",
+      "bytes": 14689
+    },
+    {
+      "path": "config/optical.csv",
+      "sha256": "75e4cfb3ece3bc5d7fa4aff632842687fd041b41e11c0cd1eb8283fba8f431a1",
+      "bytes": 28566
+    },
+    {
+      "path": "config/refined.json",
+      "sha256": "83f2160f1559fc95fddf0885d7b65a851f4bc3bc04890d9ba16607540427a449",
+      "bytes": 1875
+    },
+    {
+      "path": "cover.jpg",
+      "sha256": "af680d350f677b748a5ed52da53eb94d31ea84b436acae5834eef27cb9b9fad6",
+      "bytes": 24615
+    },
+    {
+      "path": "instagram-caption.text",
+      "sha256": "b192d0cb9365cc7224d2d2608a3abc7812c7f2da679955809b407e8af554119c",
+      "bytes": 839
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "99187973cae92b4e95dcf123882967e76a972a24468f25f90526a20951eea8c4",
+      "bytes": 103
+    },
+    {
+      "path": "solver/B.in",
+      "sha256": "f26c90b9771818b077585cf9affe300a863d8cc4bfbf921a75f0bef9dc3e5697",
+      "bytes": 583
+    },
+    {
+      "path": "solver/E.in",
+      "sha256": "f47e486245c49c1a29c0c1cac0c3e7b2ecf414a491b4e256f589e5f4f3d5ee67",
+      "bytes": 612
+    },
+    {
+      "path": "solver/LICENSE",
+      "sha256": "31194975612df51ccb646ed5d43d3eeb5f7996e8a1725b409fb3e34f93059d32",
+      "bytes": 1519
+    },
+    {
+      "path": "solver/Makefile",
+      "sha256": "8cfbbe8daf1b3f8edfb91fc0849237ecf3a9706f4598cfff4ecc68b9ea3126ad",
+      "bytes": 3251
+    },
+    {
+      "path": "solver/defs.hpp",
+      "sha256": "74d337aa9b2b07e725b85c699547bcaf51f89f1ed5310f662d3e18d17f1bd573",
+      "bytes": 4184
+    },
+    {
+      "path": "solver/globalwind.cpp",
+      "sha256": "57d01c08defea40b9c73aa31ba53a4afe329cb58c0a0d999f74f35988a93cccd",
+      "bytes": 13624
+    },
+    {
+      "path": "solver/inlet.patch",
+      "sha256": "9eedd30f6ab2838571e1cb64e58936a6eaf6e6fab977dab6fec6870de5d7fd15",
+      "bytes": 3243
+    },
+    {
+      "path": "solver/radial.patch",
+      "sha256": "5b2963c66212e5e71c3c5a2ef1caaba2ca921ee4db970e696310f748ea12ba64",
+      "bytes": 915
+    },
+    {
+      "path": "src/base.py",
+      "sha256": "e9f15f9157e0e2fbc35e8be9ece2d4ba03894151b8aaf87b2134535179940f2e",
+      "bytes": 2534
+    },
+    {
+      "path": "src/compute.py",
+      "sha256": "36265fd3f282652a3b73d56b1e9ed28419a971de1051b092355086e9255e4dc9",
+      "bytes": 672
+    },
+    {
+      "path": "src/diagnostics.py",
+      "sha256": "6891aa05c11458c3f9273e2bfb5f10432fa58db47c792fe468a8d9f21340cf91",
+      "bytes": 1587
+    },
+    {
+      "path": "src/fields.py",
+      "sha256": "0b1ecc734cbea9a6307313775a33c7dd90baa5ea001a7d70a65e227c357d0291",
+      "bytes": 1441
+    },
+    {
+      "path": "src/film.py",
+      "sha256": "888d75fb2ee3c8253079fd2fc5b5225a96202084d0c78fbc3e09b7105f7eaf67",
+      "bytes": 5389
+    },
+    {
+      "path": "src/graph.py",
+      "sha256": "76c8a0977978d47b278b3978b397de0a4ff9e4af9a0b37ad2d33c0e32f765fc5",
+      "bytes": 514
+    },
+    {
+      "path": "src/hydro.py",
+      "sha256": "fdd1f898c7e12a3b3decf3addafa29bfb06e6c0ab904cebbad883b5dc2aaa586",
+      "bytes": 4617
+    },
+    {
+      "path": "src/lines.py",
+      "sha256": "3afeced6267d0398b3446a0830736494546e2117a3b744a6dc49885131647eb2",
+      "bytes": 3933
+    },
+    {
+      "path": "src/rates.py",
+      "sha256": "a30098214490138527ae05d22a373f5dd92ca8f3b81fa6ac9426fba16af41dfe",
+      "bytes": 1077
+    },
+    {
+      "path": "src/ray.cpp",
+      "sha256": "6739fdadfbea6d522077a9f5c0354d160142b7f2d4fa8112c7e7356c56f16074",
+      "bytes": 1407
+    },
+    {
+      "path": "src/refine.cpp",
+      "sha256": "e8b253898b04e0cf753834b551a28597d3d43eac87d1ebef7b40a95931b77e1c",
+      "bytes": 2827
+    },
+    {
+      "path": "src/replay.py",
+      "sha256": "94a5b5874bb42a679f64f24c39322bf16a3a601d821f90e858dc8c8e7d56064f",
+      "bytes": 3447
+    },
+    {
+      "path": "src/sample.py",
+      "sha256": "696f741ff872cd1f675e254dd37bb112cec494bf9cd667b948b2bf5205a89165",
+      "bytes": 2474
+    },
+    {
+      "path": "src/transfer.py",
+      "sha256": "902c3ca3f4d1fbf4d3c20860b0564bac434ea74d27787c20c5ec26e77395f5eb",
+      "bytes": 1455
+    }
+  ],
+  "original_run_signature": "b089917b9060f20cb4e9f4d8cb56686b0f3620411f0dfc08ea2e54192fa6a5eb",
+  "original_records_sha256": {
+    "analysis/refined-run.json": "741381192f4ec14a7b0dd7638971390ef161910013ff6f84615f1c45c132a13a",
+    "analysis/physics.json": "1117e892f86ce22168f39428c0b756b2e22c49e9887af293c19af611fbfed4ea",
+    "analysis/refined-frames.csv": "9fa9cdac522b080ab3aaea6d7eba7899edafe053f30996f3632575577acb845f",
+    "analysis/encoded.json": "c828f971b136fca4e7039b969cf8843fc1e06b7e3dd65e2b124bd76085e253fc",
+    "config/refined.json": "b4f05450a7276f73d467180ad833c91290215b9b08c277865d854fdc02c7cfbd"
+  },
+  "verified_endpoint_RGB_sha256": "0e546aad1d172729a6317eeecca62d0b32664779a0dcea46280165ae464c96d8"
+}

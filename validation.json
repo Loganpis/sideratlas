@@ -201,5 +201,14 @@
     "reran_simulation": false,
     "full_rerender": false,
     "scope": "The publication check matched all 15 archived input and source digests, all 960 frame ages, gas brackets and held H\u03b1 selections. Using the pinned Python 3.12 environment and three original data extracts, native frame 953 matched the original pre-encode RGB hash. The full movie passed the production hash, timestamp and decode checks. The upstream cloud simulation and complete film render were not repeated."
+  },
+  "cats_eye_nebula": {
+    "episode": "010",
+    "accepted_movie_sha256": "a161880b998762f1b2165f0367558476199e204af06c9163630f0514284c84da",
+    "full_decode": true,
+    "checked_timestamps": 960,
+    "reran_simulation": false,
+    "full_rerender": false,
+    "scope": "Both rebuilt executables and the generated parent and remapped continuation inputs matched the original hashes. The year-640 endpoint reproduced the free-wind count, shock radius, downstream temperature and hot-bubble pressure. Its regenerated optical field and projected channels matched the accepted data exactly. All 960 model times and camera angles matched the production table. The refined master passed its hash, timestamp and full decode checks. The hydrodynamic evolution and complete encode were not repeated."
   }
 }

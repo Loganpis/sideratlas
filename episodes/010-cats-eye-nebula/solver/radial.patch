@@ -1,0 +1,21 @@
+--- modelB
++++ study
+@@ -233,12 +233,13 @@
+  double a=x*pi;
+  return a+.145*sin(2*a)+.041*sin(4*a)+.007*sin(6*a);
+ }
+-// Inner 20 parent cells halved. Next 12 covered by 16 widths varying
+-// smoothly from half to full. Original parent faces from R=.7568 out.
++// Two supported fixed-inlet radial refinements from B at s=288 yr.
+ Real splitradius(Real x,RegionSize rs){
+- double i=x*124.,y=(i-40)/16.;
+- double edge=i<=40?.5*i:(i>=56?i-24:20.+16.*(.5*y+.5*y*y*y-.25*y*y*y*y));
+- return .36+.0124*edge;
++ if(rs.nx1!=140 && rs.nx1!=158) throw std::runtime_error("unexpected nx1");
++ double z=(rs.nx1==140 ? 2. : 3.),b=16*z,w=(rs.nx1==140 ? 16. : 18.);
++ double i=x*rs.nx1,t=(i-b)/w;
++ double edge=i<=b?i/z:(i>=b+w?i-(rs.nx1-120):16.+w*(t/z+(1.-1./z)*t*t*t*(1.-.5*t)));
++ return .112+.0124*edge;
+ }
+ void Mesh::InitUserMeshData(ParameterInput*pin){
+  if(mesh_size.x1rat<0.) EnrollUserMeshGenerator(X1DIR,splitradius);

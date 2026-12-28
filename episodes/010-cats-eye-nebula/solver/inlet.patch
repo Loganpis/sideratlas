@@ -1,0 +1,85 @@
+--- a/src/mesh/mesh.cpp
++++ b/src/mesh/mesh.cpp
+@@ -1118,6 +1118,9 @@
+   dt_user       = dt_array[3];
+ #endif
+ 
++  // Globalwind output clock: only shorten a CFL step, so both models land on identical epochs.
++  const double spacing=2.*.00315576;
++  if(time<tlim)dt=std::min(dt,(std::floor(time/spacing+1.e-10)+1.)*spacing-time);
+   if (time < tlim && (tlim - time) < dt) // timestep would take us past desired endpoint
+     dt = tlim - time;
+ 
+--- a/src/reconstruct/plm.cpp
++++ b/src/reconstruct/plm.cpp
+@@ -109,6 +109,16 @@
+     RightEigenmatrixDotVector(IVX, il, iu, bx, wc, dwm);
+   }
+ 
++  // SiderAtlas ideal gas, PLM primitive mode. Revert to donor-cell
++  // face states next to jumps exceeding 0.6 times the local sound speed.
++  // Leave the conservative update, geometrical terms and shared HLLE flux intact.
++  for (int i=il; i<=iu; ++i) {
++    const Real cut=0.36*(5./3.)*wc(IPR,i)/wc(IDN,i);
++    Real dl=0,dr=0;
++    for(int n=IVX;n<=IVZ;++n) { dl+=SQR(dwl(n,i)); dr+=SQR(dwr(n,i)); }
++    if (dl>cut || dr>cut) for(int n=0;n<NWAVE;++n) dwm(n,i)=0.;
++  }
++
+   // compute ql_(i+1/2) and qr_(i-1/2) using limited slopes
+   for (int n=0; n<NWAVE; ++n) {
+ #pragma omp simd simdlen(SIMD_WIDTH)
+@@ -221,6 +231,16 @@
+     RightEigenmatrixDotVector(IVY, il, iu, bx, wc, dwm);
+   }
+ 
++  // SiderAtlas ideal gas, PLM primitive mode. Revert to donor-cell
++  // face states next to jumps exceeding 0.6 times the local sound speed.
++  // Leave the conservative update, geometrical terms and shared HLLE flux intact.
++  for (int i=il; i<=iu; ++i) {
++    const Real cut=0.36*(5./3.)*wc(IPR,i)/wc(IDN,i);
++    Real dl=0,dr=0;
++    for(int n=IVX;n<=IVZ;++n) { dl+=SQR(dwl(n,i)); dr+=SQR(dwr(n,i)); }
++    if (dl>cut || dr>cut) for(int n=0;n<NWAVE;++n) dwm(n,i)=0.;
++  }
++
+   // compute ql_(j+1/2) and qr_(j-1/2) using limited slopes
+   // dimensionless, not technically a "dx" quantity
+   Real dxp = (pco->x2f(j+1) - pco->x2v(j))/pco->dx2f(j);
+@@ -328,6 +348,16 @@
+     RightEigenmatrixDotVector(IVZ, il, iu, bx, wc, dwm);
+   }
+ 
++  // SiderAtlas ideal gas, PLM primitive mode. Revert to donor-cell
++  // face states next to jumps exceeding 0.6 times the local sound speed.
++  // Leave the conservative update, geometrical terms and shared HLLE flux intact.
++  for (int i=il; i<=iu; ++i) {
++    const Real cut=0.36*(5./3.)*wc(IPR,i)/wc(IDN,i);
++    Real dl=0,dr=0;
++    for(int n=IVX;n<=IVZ;++n) { dl+=SQR(dwl(n,i)); dr+=SQR(dwr(n,i)); }
++    if (dl>cut || dr>cut) for(int n=0;n<NWAVE;++n) dwm(n,i)=0.;
++  }
++
+   // compute ql_(k+1/2) and qr_(k-1/2) using limited slopes
+   Real dxp = (pco->x3f(k+1) - pco->x3v(k))/pco->dx3f(k);
+   Real dxm = (pco->x3v(k  ) - pco->x3f(k))/pco->dx3f(k);
+--- a/src/task_list/time_integrator.cpp
++++ b/src/task_list/time_integrator.cpp
+@@ -1469,6 +1469,8 @@
+       } else {
+         phydro->CalculateFluxes(phydro->w,  pfield->b,  pfield->bcc, pmb->precon->xorder);
+       }
++      extern void TimeInlet(MeshBlock*,bool);
++      TimeInlet(pmb,false);
+     }
+     return TaskStatus::next;
+   }
+@@ -2079,6 +2081,8 @@
+       } else {
+         ps->CalculateFluxes(ps->r, pmb->precon->xorder);
+       }
++      extern void TimeInlet(MeshBlock*,bool);
++      TimeInlet(pmb,true);
+     }
+     return TaskStatus::next;
+   }

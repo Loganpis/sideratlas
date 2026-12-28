@@ -1,0 +1,7 @@
+/.venv/
+/analysis/
+/cache/
+/movies/
+/gas/
+/data/
+__pycache__/

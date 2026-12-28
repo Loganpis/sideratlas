@@ -1,0 +1,158 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 960,
+  "knots_frame_year": [
+    [
+      0,
+      0
+    ],
+    [
+      64,
+      20
+    ],
+    [
+      134,
+      48
+    ],
+    [
+      172,
+      80
+    ],
+    [
+      202,
+      112
+    ],
+    [
+      249,
+      144
+    ],
+    [
+      314,
+      180
+    ],
+    [
+      391,
+      232
+    ],
+    [
+      432,
+      264
+    ],
+    [
+      480,
+      288
+    ],
+    [
+      528,
+      304
+    ],
+    [
+      565,
+      324
+    ],
+    [
+      618,
+      372
+    ],
+    [
+      657,
+      408
+    ],
+    [
+      709,
+      448
+    ],
+    [
+      760,
+      496
+    ],
+    [
+      819,
+      544
+    ],
+    [
+      879,
+      588
+    ],
+    [
+      959,
+      640
+    ]
+  ],
+  "clock": "unchanged PCHIP",
+  "fixed_width_arcsec": 16.65,
+  "centre": [
+    540,
+    1092
+  ],
+  "position_angle_deg": 22,
+  "axis_from_sky_deg": 35,
+  "distance_pc": 1310,
+  "azimuth": "1.5 deg/frame until frame 600, then clamped cubic spline",
+  "spline_knots": [
+    [
+      600,
+      900
+    ],
+    [
+      720,
+      1020
+    ],
+    [
+      840,
+      1080
+    ],
+    [
+      959,
+      1110
+    ]
+  ],
+  "slopes": [
+    1.5,
+    0.2
+  ],
+  "grid": 521,
+  "pixel_arcsec": 0.034154250000000004,
+  "step_px": 0.62,
+  "radial_samples": 4,
+  "psf_fwhm": 0.074,
+  "tone": "src/transfer.py",
+  "channels": [
+    "Ha",
+    "O3",
+    "N2",
+    "hot_pressure_column"
+  ],
+  "opts": [
+    "-vf",
+    "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p",
+    "-an",
+    "-c:v",
+    "libx264",
+    "-threads",
+    "3",
+    "-preset",
+    "fast",
+    "-crf",
+    "12",
+    "-g",
+    "60",
+    "-keyint_min",
+    "60",
+    "-sc_threshold",
+    "0",
+    "-bf",
+    "0",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-video_track_timescale",
+    "30000"
+  ],
+  "segment_frames": 60
+}

@@ -1,0 +1,42 @@
+<job>
+problem_id = sphere
+<time>
+start_time = 0
+cfl_number = 0.30
+tlim = 0.30295296
+nlim = -1
+integrator = rk2
+xorder = 2
+ncycle_out = 20
+<mesh>
+nx1 = 120
+x1min = .112
+x1max = 1.60
+ix1_bc = user
+ox1_bc = outflow
+nx2 = 44
+x2min = 0.0
+x2max = 3.141592653589793
+x2rat = -1
+ix2_bc = polar
+ox2_bc = polar
+nx3 = 96
+x3min = 0.0
+x3max = 6.283185307179586
+ix3_bc = periodic
+ox3_bc = periodic
+<output1>
+file_type = rst
+dt = 0.15147648
+<hydro>
+gamma = 1.6666666666666667
+dfloor = 1.e-14
+pfloor = 1.e-12
+polar_average = false
+<problem>
+interval = 4
+contrast = 5
+wedge = 1
+jet = 1
+
+superwind = 1

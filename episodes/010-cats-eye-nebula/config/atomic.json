@@ -1,0 +1,44 @@
+{
+  "tables": [
+    {
+      "file": "pl.dat",
+      "url": "https://www.pa.uky.edu/~verner/dima/rec/pl.dat",
+      "sha256": "666258903b068ec2d942be7758f5e3d0c2f0207657ec46de38adca65ab8fed79"
+    },
+    {
+      "file": "ldr.dat",
+      "url": "https://www.pa.uky.edu/~verner/dima/rec/ldr.dat",
+      "sha256": "ce7e49208d5fcefed89b7433eda7eee283557b7f360bbb837c185133757c0f68"
+    },
+    {
+      "file": "verner-1996-photo.dat",
+      "url": "https://www.pa.uky.edu/~verner/dima/photo/photo.dat",
+      "sha256": "a53e73b0af4cc6b801aef67b84bd964e3ed8c9c4992f214e4a69dc7e4443f389"
+    }
+  ],
+  "coefficients": {
+    "pyneb": "1.1.32",
+    "recombination": "h_i_rec_SH95.hdf5",
+    "lines": {
+      "O3": {
+        "atom": "o_iii_atom_FFT04-SZ00.dat",
+        "collisions": "o_iii_coll_SSB14.dat",
+        "upper": 4,
+        "critical_8000": 643935.4254378285,
+        "critical_10000": 691207.5283787353
+      },
+      "N2": {
+        "atom": "n_ii_atom_FFT04.dat",
+        "collisions": "n_ii_coll_T11.dat",
+        "upper": 4,
+        "critical_8000": 80161.51578675683,
+        "critical_10000": 88646.73371732041
+      }
+    },
+    "control_8000K_5000cm3": [
+      4.346306179973983e-25,
+      1.8642402234015217e-21,
+      3.685453608800591e-21
+    ]
+  }
+}

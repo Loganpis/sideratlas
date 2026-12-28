@@ -12,6 +12,7 @@ The exact accepted movies are authoritative artifacts. Consolidation preserves t
 | 006 | Frozen radial/photon histories are separate assets; external MIST/rate/No.004 inputs required; rebuilt Metal projector passed a bounded CPU comparison; full movie not rerendered here |
 | 007 | Selected source/configuration and small optical inputs included; large numerical histories remain local; regenerating the calculation is possible but full clean-checkout film reproduction was not performed |
 | [008](episodes/008-molecular-cloud) | Replay from public STARFORGE data. The source clock and held Hα epochs match all 960 production records. |
+| [010](episodes/010-cats-eye-nebula) | B0 and B2 build, input and endpoint checks. Optical replay requires regenerated or archived fields. |
 
 Consolidation measurements: [validation.json](validation.json).
 
@@ -58,3 +59,7 @@ The portable source preserves 40 numerical callable bodies, the physical source 
 ## No.008 release checks
 
 The publication check matched all 15 archived input and source digests, all 960 frame ages, gas brackets and held Hα selections. Using the pinned Python 3.12 environment and three original data extracts, native frame 953 matched the original pre-encode RGB hash. The full movie passed the production hash, timestamp and decode checks. The upstream cloud simulation and complete film render were not repeated.
+
+## No.010 release checks
+
+Both rebuilt executables and the generated parent and remapped continuation inputs matched the original hashes. The year-640 endpoint reproduced the free-wind count, shock radius, downstream temperature and hot-bubble pressure. Its regenerated optical field and projected channels matched the accepted data exactly. All 960 model times and camera angles matched the production table. The refined master passed its hash, timestamp and full decode checks. The hydrodynamic evolution and complete encode were not repeated.
