@@ -151,6 +151,25 @@
     "url": "https://github.com/Loganpis/sideratlas/releases/download/no007-v1.0.0/SiderAtlas-No007-The-Spiral-Galaxy-32s-1080x1920.mp4"
   },
   {
+    "number": "008",
+    "repo": null,
+    "original_filename": "SiderAtlas-No008-The-Molecular-Cloud.mp4",
+    "sha256": "b9b02193c2db1fff4a798c29ee2e7595b5e78f5605027b20e3e0255a489fe666",
+    "bytes": 25887791,
+    "validated_format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "frames": 960,
+      "seconds": 32
+    },
+    "complete_decode_passed": true,
+    "path": "episodes/008-molecular-cloud",
+    "title": "THE MOLECULAR CLOUD",
+    "tag": "no008-v1.0.0",
+    "url": "https://github.com/Loganpis/sideratlas/releases/download/no008-v1.0.0/SiderAtlas-No008-The-Molecular-Cloud.mp4"
+  },
+  {
     "number": "009",
     "repo": null,
     "original_filename": "SiderAtlas-No009-460k-Galaxy-Collision-Exploratory-Provisional.mp4",

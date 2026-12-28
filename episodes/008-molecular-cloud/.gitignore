@@ -1,0 +1,6 @@
+/.venv/
+/data/
+/work/
+__pycache__/
+work-inputs.txt
+all-inputs.txt

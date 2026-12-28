@@ -11,6 +11,7 @@ The exact accepted movies are authoritative artifacts. Consolidation preserves t
 | 005 | Cached gas workflow tested originally; two Bifrost-derived surface inputs remain unredistributed; public clone alone cannot render the complete scene |
 | 006 | Frozen radial/photon histories are separate assets; external MIST/rate/No.004 inputs required; rebuilt Metal projector passed a bounded CPU comparison; full movie not rerendered here |
 | 007 | Selected source/configuration and small optical inputs included; large numerical histories remain local; regenerating the calculation is possible but full clean-checkout film reproduction was not performed |
+| [008](episodes/008-molecular-cloud) | Replay from public STARFORGE data. The source clock and held Hα epochs match all 960 production records. |
 
 Consolidation measurements: [validation.json](validation.json).
 
@@ -53,3 +54,7 @@ The accepted trailing22 movie is unchanged: 1080 × 1920, 30 fps, 960 frames and
 The original strict central any-channel ceiling check remains false (1.352% versus 1%). The user explicitly accepted the diagnosed cream-colored gamut normalization; no other failed check was waived. Numerical controls are internal tests of an externally forced model, not a live self-gravitating galaxy or agreement with observations.
 
 The portable source preserves 40 numerical callable bodies, the physical source stage and the complete integration loop. Bounded force, lookup, native initialization, camera and original cached-history comparisons pass. No new physical run, image or movie was generated, and no full clean-checkout regeneration is claimed. Large numerical histories are not tracked. Details and practical commands are in the [episode README](episodes/007-spiral-galaxy/README.md); compact measurements are under `spiral_galaxy` in [validation.json](validation.json). Earlier episode data and source are unchanged.
+
+## No.008 release checks
+
+The publication check matched all 15 archived input and source digests, all 960 frame ages, gas brackets and held Hα selections. Using the pinned Python 3.12 environment and three original data extracts, native frame 953 matched the original pre-encode RGB hash. The full movie passed the production hash, timestamp and decode checks. The upstream cloud simulation and complete film render were not repeated.

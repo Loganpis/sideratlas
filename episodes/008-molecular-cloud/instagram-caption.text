@@ -1,0 +1,27 @@
+NO.008 — THE MOLECULAR CLOUD
+@sideratlas
+
+Gravity draws cold gas into filaments. Stars form inside them. As the cloud clears, more starlight escapes the dust.
+
+CALCULATED
+One published 3D STARFORGE v1.3 radiation-MHD simulation follows a solar-metallicity cloud initially 10 parsecs in radius and 20,000 solar masses. A fixed camera follows 0.493 to 9.993 million years of cloud age in 32 seconds. Playback accelerates and slows.
+
+Red traces hydrogen recombination light (Hα) after dust extinction. Green and blue show dust emission at 160 and 250 micrometres. Bright points trace starlight seen through the cloud. The colors combine optical and infrared wavelengths.
+
+ASSUMPTIONS
+SiderAtlas reconstructs gas motion between snapshots using matched elements and velocities. Stars appear at their recorded births and follow straight segments between positions. The imaging uses thermal dust, fixed grain opacity, case-B Hα, blackbody stellar spectra and layered extinction. In intervals where interpolation tested poorly, the affected dust or stellar brightness holds its measured value. Exposure stays fixed.
+
+Each red hydrogen-emission map comes from a saved simulation time and remains on screen until the next selected output. Motion of an ionization front between saved times remains unresolved.
+
+CREDIT
+Simulation by Dávid Guszejnov, Mike Grudić, and the STARFORGE Project. SiderAtlas created the reconstruction, line-of-sight imaging, false-color composite, time compression and edit. Media under CC BY 4.0.
+STARFORGE media terms: https://starforge.space/stuff.html
+License: https://creativecommons.org/licenses/by/4.0/
+
+SOURCES
+Grudić et al. (2021), STARFORGE methods, doi:10.1093/mnras/stab1347
+Grudić et al. (2022), full-feedback cloud study, doi:10.1093/mnras/stac526
+Guszejnov et al. (2022), feedback and environment, doi:10.1093/mnras/stac2060
+Storey & Hummer (1995), hydrogen recombination, doi:10.1093/mnras/272.1.41
+Luridiana et al. (2015), PyNeb, doi:10.1051/0004-6361/201323152
+Draine, Milky Way dust optical properties, R_V = 3.1

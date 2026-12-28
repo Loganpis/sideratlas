@@ -1,0 +1,106 @@
+{
+  "sha256": "b9b02193c2db1fff4a798c29ee2e7595b5e78f5605027b20e3e0255a489fe666",
+  "bytes": 25887791,
+  "selected_model": "STARFORGE v1.3 M2e4_R10 Res126 seed 42, camera A, held Halpha",
+  "release_tag": "no008-v1.0.0",
+  "original_filename": "SiderAtlas-No008-The-Molecular-Cloud.mp4",
+  "source_video": "results/production/SiderAtlas-No008-The-Molecular-Cloud.mp4",
+  "cover_frame": 833,
+  "source_files": [
+    {
+      "path": ".gitignore",
+      "sha256": "671e2d3525ee255a6523d2814ac9c8ed3a336aa4939466de82cee2a51ebd0a53",
+      "bytes": 66
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "9d7a419bd9f3dc168d8c225cda4e34329e4b94681e36b6c7542c24f4ff3a6d4b",
+      "bytes": 2007
+    },
+    {
+      "path": "README.md",
+      "sha256": "2a3da344b20d3fc00db1b89012411d976356b348c8dc28c8414399450cbffcb3",
+      "bytes": 7350
+    },
+    {
+      "path": "config/accepted.json",
+      "sha256": "9c7c531ecc82540baa1af1361f7de8d0dd1e30a36bb1c65802a7d9c5e4ad72f0",
+      "bytes": 1847
+    },
+    {
+      "path": "config/production.json",
+      "sha256": "a1b8c503e185f30acedc7345a6a96732e71c08171124b6b9acf7ec97009c8ea3",
+      "bytes": 11167
+    },
+    {
+      "path": "config/reference.csv",
+      "sha256": "072e2f6669a26daf78fed7d2bd1bbb49e70dbda05563a67900b80a9469aef673",
+      "bytes": 100251
+    },
+    {
+      "path": "cover.jpg",
+      "sha256": "a684999cc49ce1ef1fb21d4ff42055c81b28f983b2e2439eb44390fa9d3e0566",
+      "bytes": 35490
+    },
+    {
+      "path": "instagram-caption.text",
+      "sha256": "004a1e8a2da1ee5b9d007d12020c187e56fabca5e67d947f829fa1afa9bf17ca",
+      "bytes": 2055
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "8a30b6cb3caa4e94bcdad933a8270092242a4cefe4efa0059b45fa672d4161d9",
+      "bytes": 70
+    },
+    {
+      "path": "src/images.py",
+      "sha256": "7293c4021ff28564a32bb58c7ab4eba651cfe3475e35f5c75e64f2c9f1cf7ad6",
+      "bytes": 1300
+    },
+    {
+      "path": "src/model.py",
+      "sha256": "24c75e2018f96f0963441f1dbbdbe42dd1f5a22975289f38fcdd3c0016b9f634",
+      "bytes": 2875
+    },
+    {
+      "path": "src/motion.py",
+      "sha256": "eb2192b1522c11b7ed1d6e45f3f92c16b6bdac77764335400a61506a7e092f0d",
+      "bytes": 2201
+    },
+    {
+      "path": "src/project.py",
+      "sha256": "8458595911d364a889412efb43276ece5d57234b8c7a67179d04a092fd6715e4",
+      "bytes": 3608
+    },
+    {
+      "path": "src/render.py",
+      "sha256": "e8eef2475329867e3aa86d34ee2fe74d0ee5ac324a0f6329cd5ebae8525031ba",
+      "bytes": 4716
+    },
+    {
+      "path": "src/run.py",
+      "sha256": "3822aafd1f4cade86849d6f14bbd28ade5f4a02f6f3689d035ee9f1e1530df7d",
+      "bytes": 4034
+    },
+    {
+      "path": "src/schedule.py",
+      "sha256": "402195ef3c812c495ea68c4e2814665c77c293683cdd031b065a7cc71d325c38",
+      "bytes": 1557
+    },
+    {
+      "path": "src/snapshots.py",
+      "sha256": "153179cdb01d86f51db207054f978fba7231cda99990a933bc3c9601a45610bd",
+      "bytes": 3255
+    },
+    {
+      "path": "src/transfer.py",
+      "sha256": "84c21615919ac9aa843638786dec177fd3e58a8f43a7e2e52fb66bf870e96658",
+      "bytes": 3436
+    },
+    {
+      "path": "src/video.py",
+      "sha256": "d9a66cd17c0ebc9fa7c74e3e20fb5ea6d8afc7c84245ccdb0483c5d07f906b7c",
+      "bytes": 2893
+    }
+  ]
+}

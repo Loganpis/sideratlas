@@ -1,0 +1,37 @@
+{
+  "sha256": "b9b02193c2db1fff4a798c29ee2e7595b5e78f5605027b20e3e0255a489fe666",
+  "decoded_distinct": 960,
+  "pipeline_hashes": {
+    "model.py": "566285b705fff5694207fd13440d92ee9db775a953ac37602d66eed00c5dfb8e",
+    "project.py": "53a3f152f82bdf5ae92b44ea264a84350b0faad7da0d642acf5628d520ebfc81",
+    "temporal.py": "7be4a6190e3101572cba97d966798e1f9cd9ceb485fa0e6294fb631736abd7f2",
+    "dev_render.py": "748e906c70fdec0c61ff59d7e9557293a2cbddee7dc8fd48afb27a5c25e9fad8",
+    "production_data.py": "2036c91a6b69490bee760370757b7d8be9957dab147662a5d701c2e2d43e3188",
+    "production_transfer.py": "fce40864c4e8ce51810a825c148d7ec4523dc916dd9aa08cd83541e2b9aa4195",
+    "production_render.py": "6ac554a500ea050f4dbbd525ff3a7cee96d67ccc9452e69fda33ea056fbe77b9",
+    "storyboard.py": "6f9a712dd50572a8b854fba1ed7cef8233ebad959b4779600215ce8e1f1a4aeb",
+    "images.py": "e120f69bfb8ae69f26a80e8b6ffc6023dfdd333300b9f7425593f1ccdf64761a",
+    "production_video.py": "0d4b4e866949f6d08300d28a445f910045bdd8f3438af150d6fb84d70fcf19d9",
+    "pyneb-v3.npz": "1e7a00ca011c44d97e236358b00b5c718236d3ba7eb09696a78eb1fb26b43965",
+    "draine-rv31.dat": "b56680cc38b85f051f20c4405303e8c480cc9bec714fd5ba722a257a40ae840c",
+    "Source-and-display.json": "a1b8c503e185f30acedc7345a6a96732e71c08171124b6b9acf7ec97009c8ea3",
+    "lmroman10-regular.otf": "1aa18cfefa58132c52ce5de70db1fd1154201c19cd2b2cdaffba4906a33e6852",
+    "lmroman12-bold.otf": "28c8782ac2b6486958b5dc7610ada7800c53546ff7f36bc65909a876e1cd338e"
+  },
+  "frames": [
+    0,
+    959
+  ],
+  "age_Myr": [
+    0.49349760438056073,
+    9.993326488706792
+  ],
+  "first_frame_with_star": 238,
+  "ending_sinks": 303,
+  "maximum_mass_error": 9.306066206526964e-08,
+  "source_to_decoded_sRGB_MAE": {
+    "mean": 1.076674371999314,
+    "p95": 1.1624982880015433,
+    "maximum": 1.2389581725823045
+  }
+}

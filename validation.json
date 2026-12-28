@@ -192,5 +192,14 @@
       "native_shutter_and_display_AST_identical_after_unwrap": true
     },
     "scope": "Internal numerical/encoding and bounded publication-source checks. No new physical simulation, image render or full clean-checkout film regeneration. Not observational or live-galaxy validation."
+  },
+  "molecular_cloud": {
+    "episode": "008",
+    "accepted_movie_sha256": "b9b02193c2db1fff4a798c29ee2e7595b5e78f5605027b20e3e0255a489fe666",
+    "full_decode": true,
+    "checked_timestamps": 960,
+    "reran_simulation": false,
+    "full_rerender": false,
+    "scope": "The publication check matched all 15 archived input and source digests, all 960 frame ages, gas brackets and held H\u03b1 selections. Using the pinned Python 3.12 environment and three original data extracts, native frame 953 matched the original pre-encode RGB hash. The full movie passed the production hash, timestamp and decode checks. The upstream cloud simulation and complete film render were not repeated."
   }
 }
