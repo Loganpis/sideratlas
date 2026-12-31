@@ -210,5 +210,24 @@
     "reran_simulation": false,
     "full_rerender": false,
     "scope": "Both rebuilt executables and the generated parent and remapped continuation inputs matched the original hashes. The year-640 endpoint reproduced the free-wind count, shock radius, downstream temperature and hot-bubble pressure. Its regenerated optical field and projected channels matched the accepted data exactly. All 960 model times and camera angles matched the production table. The refined master passed its hash, timestamp and full decode checks. The hydrodynamic evolution and complete encode were not repeated."
+  },
+  "sombrero_galaxy": {
+    "episode": "011",
+    "accepted_movie_sha256": "5a3d7330a506003dc0e15cb382bde4e94a0173288d4ff1d4d22f83a545ef7ebd",
+    "model_asset_sha256": "e4de96bcc9501d5c154adcf0c4a6009054b5356257904af8f006cfa9f62e1eee",
+    "full_decode": true,
+    "checked_timestamps": 960,
+    "stellar_replay_Myr": 160,
+    "states_matched": 32,
+    "master_frames_matched": [
+      0,
+      239,
+      240,
+      480,
+      720,
+      959
+    ],
+    "full_rerender": false,
+    "scope": "The compact build matched all 32 phase-space checkpoints, the 960 exposure position arrays by aggregate digest, the light weights and six uncompressed RGB masters. The frozen scene returned pixel for pixel after one orbit. A full decode of the selected MP4 confirmed all 960 timestamps. Publication reused the existing encode. This tests replay of the fixed field and prescribed dust flow. It does not validate the long-term behavior of real dust clouds."
   }
 }

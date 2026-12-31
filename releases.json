@@ -206,5 +206,24 @@
     "title": "THE CAT\u2019S EYE NEBULA",
     "tag": "no010-v1.0.0",
     "url": "https://github.com/Loganpis/sideratlas/releases/download/no010-v1.0.0/SiderAtlas-No010-The-Cats-Eye-Nebula-Refined.mp4"
+  },
+  {
+    "number": "011",
+    "repo": null,
+    "original_filename": "SiderAtlas-No011-Sombrero-Orbit-360deg.mp4",
+    "sha256": "5a3d7330a506003dc0e15cb382bde4e94a0173288d4ff1d4d22f83a545ef7ebd",
+    "bytes": 16770170,
+    "validated_format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "frames": 960,
+      "seconds": 32
+    },
+    "complete_decode_passed": true,
+    "path": "episodes/011-sombrero-galaxy",
+    "title": "THE SOMBRERO GALAXY",
+    "tag": "no011-v1.0.0",
+    "url": "https://github.com/Loganpis/sideratlas/releases/download/no011-v1.0.0/SiderAtlas-No011-Sombrero-Orbit-360deg.mp4"
   }
 ]

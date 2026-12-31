@@ -1,0 +1,46 @@
+{
+  "file": "SiderAtlas-No011-Fixed-A0.npz",
+  "url": "https://github.com/Loganpis/sideratlas/releases/download/no011-v1.0.0/SiderAtlas-No011-Fixed-A0.npz",
+  "sha256": "e4de96bcc9501d5c154adcf0c4a6009054b5356257904af8f006cfa9f62e1eee",
+  "bytes": 4857717,
+  "arrays": {
+    "x": {
+      "shape": [
+        64000,
+        6
+      ],
+      "dtype": "<f8",
+      "sha256": "518e5531cc6afcb4c549ff4834ab2417f16851f98adba0379136a58bbaa4e8ee"
+    },
+    "m": {
+      "shape": [
+        64000
+      ],
+      "dtype": "<f8",
+      "sha256": "70748ed7ad8096771a0d75adc6d6820d46f517129880af36d9b84e97a84045e5"
+    },
+    "c": {
+      "shape": [
+        64000
+      ],
+      "dtype": "<i8",
+      "sha256": "d965d8810d47aba78479be247ace579ed07d214b8ed901c1b9a96ea3ee83e156"
+    },
+    "ref": {
+      "shape": [
+        72,
+        9
+      ],
+      "dtype": "<f8",
+      "sha256": "731603eb826e95e3bc9a384bbf2001c5808e4b15ec20862d84b0f760b761bf46"
+    },
+    "tbl": {
+      "shape": [
+        1101,
+        283
+      ],
+      "dtype": "<f8",
+      "sha256": "f724cbfafb7932bb4621358f42cab930d902d2c000b9e87e4b9a472f581ea3bf"
+    }
+  }
+}

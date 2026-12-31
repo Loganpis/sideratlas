@@ -2,7 +2,7 @@
 
 Numerical visualizations of astrophysical phenomena, combining physical models, scientific computation, and cinematic rendering.
 
-Ten selected films · 32 seconds each · 1080 × 1920 · 30 fps
+Eleven selected films · 32 seconds each · 1080 × 1920 · 30 fps
 
 | **NO.001 — THE BLACK HOLE** | **NO.002 — THE PULSAR** | **NO.003 — THE WHITE DWARF** |
 |---|---|---|
@@ -22,11 +22,11 @@ Ten selected films · 32 seconds each · 1080 × 1920 · 30 fps
 | Calculated stellar and gas responses to an externally prescribed spiral potential. | Starlight and infrared dust emission reveal stars forming in a turbulent cloud. | Two live galaxy models make four close passes and form a shared stellar remnant. |
 | [Watch](https://github.com/Loganpis/sideratlas/releases/download/no007-v1.0.0/SiderAtlas-No007-The-Spiral-Galaxy-32s-1080x1920.mp4) · [Source & science](episodes/007-spiral-galaxy) | [Watch](https://github.com/Loganpis/sideratlas/releases/download/no008-v1.0.0/SiderAtlas-No008-The-Molecular-Cloud.mp4) · [Source & science](episodes/008-molecular-cloud) | [Watch](https://github.com/Loganpis/sideratlas/releases/download/no009-v1.0.0/SiderAtlas-No009-460k-Galaxy-Collision-Exploratory-Provisional.mp4) · [Release & science](episodes/009-galaxy-collision) |
 
-| **NO.010 — THE CAT’S EYE NEBULA** |
-| --- |
-| [<img src="episodes/010-cats-eye-nebula/cover.jpg" width="216" alt="The Cat’s Eye Nebula">](https://github.com/Loganpis/sideratlas/releases/download/no010-v1.0.0/SiderAtlas-No010-The-Cats-Eye-Nebula-Refined.mp4) |
-| An early jet and successive winds leave faint arcs outside a swept-up shell. |
-| [Watch](https://github.com/Loganpis/sideratlas/releases/download/no010-v1.0.0/SiderAtlas-No010-The-Cats-Eye-Nebula-Refined.mp4) · [Source & science](episodes/010-cats-eye-nebula) |
+| **NO.010 — THE CAT’S EYE NEBULA** | **NO.011 — THE SOMBRERO GALAXY** |
+| --- | --- |
+| [<img src="episodes/010-cats-eye-nebula/cover.jpg" width="216" alt="The Cat’s Eye Nebula">](https://github.com/Loganpis/sideratlas/releases/download/no010-v1.0.0/SiderAtlas-No010-The-Cats-Eye-Nebula-Refined.mp4) | [<img src="episodes/011-sombrero-galaxy/cover.jpg" width="216" alt="The Sombrero Galaxy">](https://github.com/Loganpis/sideratlas/releases/download/no011-v1.0.0/SiderAtlas-No011-Sombrero-Orbit-360deg.mp4) |
+| An early jet and successive winds leave faint arcs outside a swept-up shell. | One camera orbit follows 160 million years of stellar motion and a shearing dust ring. |
+| [Watch](https://github.com/Loganpis/sideratlas/releases/download/no010-v1.0.0/SiderAtlas-No010-The-Cats-Eye-Nebula-Refined.mp4) · [Source & science](episodes/010-cats-eye-nebula) | [Watch](https://github.com/Loganpis/sideratlas/releases/download/no011-v1.0.0/SiderAtlas-No011-Sombrero-Orbit-360deg.mp4) · [Source & science](episodes/011-sombrero-galaxy) |
 
 The models have different levels of approximation. Each episode identifies calculated quantities, prescribed behavior, display enhancements and reproduction limits. These films are scientific visualizations, not telescope recordings.
 

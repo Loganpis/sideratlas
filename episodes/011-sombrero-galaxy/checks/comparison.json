@@ -1,0 +1,17 @@
+{
+  "states": 32,
+  "all_positions": true,
+  "weights": true,
+  "max_light_error": 1.7053025658242404e-13,
+  "compact": 0.011698240454861111,
+  "broad": 0.019930000000000003,
+  "frozen_match": true,
+  "masters": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

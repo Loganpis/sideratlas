@@ -1,0 +1,10 @@
+{
+  "original_frame0": "a48f818b47540014891bbc0a5eefc3272803a7e24050262dd4535f194093228b",
+  "same_after_360": true,
+  "selected": 2279,
+  "median_change_sky_radius_px": 76.29783968090776,
+  "p90_change_sky_radius_px": 255.20640084361153,
+  "fraction_depth_change_over_01": 0.3400614304519526,
+  "max_depth_change": 23.815528123639524,
+  "geometric_return_px": 0.0
+}

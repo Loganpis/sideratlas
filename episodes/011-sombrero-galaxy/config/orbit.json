@@ -1,0 +1,13 @@
+{
+  "fps": 30,
+  "frames": 960,
+  "preview_frames": 240,
+  "distance_kpc": 9550,
+  "inclination_deg": 84.0,
+  "roll_deg": -45.0,
+  "scale_px_kpc": 63.0,
+  "first_az_deg": 0.0,
+  "turn_deg": 360.0,
+  "preview": "SiderAtlas-No011-Sombrero-Orbit-90deg.mp4",
+  "reel": "SiderAtlas-No011-Sombrero-Orbit-360deg.mp4"
+}

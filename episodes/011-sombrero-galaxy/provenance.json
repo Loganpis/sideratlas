@@ -1,0 +1,167 @@
+{
+  "sha256": "5a3d7330a506003dc0e15cb382bde4e94a0173288d4ff1d4d22f83a545ef7ebd",
+  "bytes": 16770170,
+  "selected_model": "Fixed A0, 160 Myr, one 360 degree orbit",
+  "release_tag": "no011-v1.0.0",
+  "original_filename": "SiderAtlas-No011-Sombrero-Orbit-360deg.mp4",
+  "source_video": "visual-production/orbit-360/SiderAtlas-No011-Sombrero-Orbit-360deg.mp4",
+  "cover_frame": 480,
+  "external_input": {
+    "file": "SiderAtlas-No011-Fixed-A0.npz",
+    "url": "https://github.com/Loganpis/sideratlas/releases/download/no011-v1.0.0/SiderAtlas-No011-Fixed-A0.npz",
+    "sha256": "e4de96bcc9501d5c154adcf0c4a6009054b5356257904af8f006cfa9f62e1eee",
+    "bytes": 4857717
+  },
+  "source_files": [
+    {
+      "path": ".gitignore",
+      "sha256": "939f0056cd8e91bb11a973cfa1db9e3d995765befd42f5a257b1d99fa8e1061a",
+      "bytes": 18
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "1f9465765db38d97e3059ae1d0b33649cec48f4f31e735d351939d1081628bd0",
+      "bytes": 1676
+    },
+    {
+      "path": "README.md",
+      "sha256": "90596f12bc611c215edba56c4513cb5b2b1da8cf2c84e8bde106a117dd33a67d",
+      "bytes": 3808
+    },
+    {
+      "path": "REPRODUCE.md",
+      "sha256": "61babd118ecb0404a6c93551a49ef0e7b49221fb369b5b72df5d388ad628f6e4",
+      "bytes": 5989
+    },
+    {
+      "path": "build.sh",
+      "sha256": "f5927e9faad4a31e7cf61cf5632cd22eaf0e3df42491f3718317f91ffc162942",
+      "bytes": 1315
+    },
+    {
+      "path": "checks/comparison.json",
+      "sha256": "f0bdd779b30cd65e66a7180b89e07b0d55409685c5f37bbf3211b1672c53306c",
+      "bytes": 279
+    },
+    {
+      "path": "checks/control.json",
+      "sha256": "1d2edd5f142a1b86e09dafb51bc3f3dd5a1f36e564dc77e812cb22083baf924b",
+      "bytes": 367
+    },
+    {
+      "path": "checks/reel_check.json",
+      "sha256": "851b95b80e846e2b549ee39e506f9e7d5ce85d5790d0fdec005f779551ca9af2",
+      "bytes": 1440
+    },
+    {
+      "path": "checks/reference.json",
+      "sha256": "c712a6480d2fac688c33766e5f6676a7a8652362ccf4015550d96f15fcb398d7",
+      "bytes": 3145
+    },
+    {
+      "path": "config/encoder.json",
+      "sha256": "e1dc33d607602df773ab549296ae55b1766d2f1d688597c16de6140ab68f3fc7",
+      "bytes": 549
+    },
+    {
+      "path": "config/input.json",
+      "sha256": "6cd7ac842273739fde66857f18d42cb084f630bb2e44abf5a6d18b23f11c94f0",
+      "bytes": 1126
+    },
+    {
+      "path": "config/orbit.json",
+      "sha256": "c81049fa4b3f0bc9ab1be6db1afd0aec7571b2f987c11f1656c3a6f65e44eac5",
+      "bytes": 312
+    },
+    {
+      "path": "config/scene.json",
+      "sha256": "fcbce76bd757aceb1cc08daa593c564e6788897f7d95fba54a2933c156596e10",
+      "bytes": 1446
+    },
+    {
+      "path": "cover.jpg",
+      "sha256": "48151372182a6866fc96fd5bda15c8f9d223f43c705cb67951810a4752f8c6ae",
+      "bytes": 35002
+    },
+    {
+      "path": "instagram-caption.text",
+      "sha256": "c90e72c7038db2a9cdf5a5585836450e3c573393c9ca1094eed4b57f6523e7db",
+      "bytes": 908
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "4c1cf3f5ebf87fe6cf7bf2e90f8646f14dd34e30eff00a455321f177c67e2bb8",
+      "bytes": 43
+    },
+    {
+      "path": "src/check_orbit.py",
+      "sha256": "9e3f8e57b45d617186a1d6959167a2e42c7b42082a03f73e566af0f4a160a719",
+      "bytes": 8374
+    },
+    {
+      "path": "src/control.py",
+      "sha256": "2661e32c4632dff2d64391b86cfa2975ec48211b39bd640e64e7e871409e192b",
+      "bytes": 1991
+    },
+    {
+      "path": "src/field.py",
+      "sha256": "c1bb38ea39cd292e5f656d9beebf567e1d965477d0ef99ef12e63f3407cae018",
+      "bytes": 5524
+    },
+    {
+      "path": "src/grav2.cpp",
+      "sha256": "69d8fbe0fa012fa080b46feab9b088d9f9841d530671acd87a400795dd6c600c",
+      "bytes": 5476
+    },
+    {
+      "path": "src/inputs.py",
+      "sha256": "958325dd476d7c99b11216c61c39990c8ce381838464bd40918b0b0b38ee3d06",
+      "bytes": 1163
+    },
+    {
+      "path": "src/integrator.py",
+      "sha256": "cd6ca7de377ec184df31fce4daf1a591df3755a9f3535870aa26ce9995c91104",
+      "bytes": 2071
+    },
+    {
+      "path": "src/light.py",
+      "sha256": "68bae2d78bebc4bf31876f2a36ac53e9c2707c221e764c94d7f2962abf5708ab",
+      "bytes": 3093
+    },
+    {
+      "path": "src/optical.cpp",
+      "sha256": "4d85582b108d487380329441252f2c1270aa8cf7933384aeb1b15a529ddca3e5",
+      "bytes": 5973
+    },
+    {
+      "path": "src/orbit.py",
+      "sha256": "b1b6bfed7597e919c109d10507bf2c751a761a830c717d30766a6506a1c34fac",
+      "bytes": 5043
+    },
+    {
+      "path": "src/rayforce.cpp",
+      "sha256": "f977e4083420ccef98317b082bd9d07c5aaa58917dcfb821914c6e1ec6fd51db",
+      "bytes": 162
+    },
+    {
+      "path": "src/render.py",
+      "sha256": "40d96f95ca71004dba38c8b0a89b4707f4b31047fc9bb0f5a7b0ea785cabcaef",
+      "bytes": 4056
+    },
+    {
+      "path": "src/replay.py",
+      "sha256": "36ce54f4f40267a84fca7cf2780f7d859bafb21c4e712332870c5ffaa3a0aade",
+      "bytes": 4371
+    },
+    {
+      "path": "src/shared.py",
+      "sha256": "e26462a81c0a4f88f8c54f85c4dacf4dad1f64ce77787cc32142be0b253b88b3",
+      "bytes": 1073
+    },
+    {
+      "path": "src/shoot.py",
+      "sha256": "cf258eb49560d30fda90458298eb4d37f3aaf7db1416798eed2dd0e5b9b0c01a",
+      "bytes": 4681
+    }
+  ]
+}

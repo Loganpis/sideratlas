@@ -13,6 +13,7 @@ The exact accepted movies are authoritative artifacts. Consolidation preserves t
 | 007 | Selected source/configuration and small optical inputs included; large numerical histories remain local; regenerating the calculation is possible but full clean-checkout film reproduction was not performed |
 | [008](episodes/008-molecular-cloud) | Replay from public STARFORGE data. The source clock and held Hα epochs match all 960 production records. |
 | [010](episodes/010-cats-eye-nebula) | B0 and B2 build, input and endpoint checks. Optical replay requires regenerated or archived fields. |
+| [011](episodes/011-sombrero-galaxy) | Fixed A0 realization supplied as a release asset. Verified stellar replay, dust transport and six native frames. |
 
 Consolidation measurements: [validation.json](validation.json).
 
@@ -63,3 +64,7 @@ The publication check matched all 15 archived input and source digests, all 960 
 ## No.010 release checks
 
 Both rebuilt executables and the generated parent and remapped continuation inputs matched the original hashes. The year-640 endpoint reproduced the free-wind count, shock radius, downstream temperature and hot-bubble pressure. Its regenerated optical field and projected channels matched the accepted data exactly. All 960 model times and camera angles matched the production table. The refined master passed its hash, timestamp and full decode checks. The hydrodynamic evolution and complete encode were not repeated.
+
+## No.011 release checks
+
+The compact build matched all 32 phase-space checkpoints, the 960 exposure position arrays by aggregate digest, the light weights and six uncompressed RGB masters. The frozen scene returned pixel for pixel after one orbit. A full decode of the selected MP4 confirmed all 960 timestamps. Publication reused the existing encode. This tests replay of the fixed field and prescribed dust flow. It does not validate the long-term behavior of real dust clouds. [Reproduction and limitations](episodes/011-sombrero-galaxy/REPRODUCE.md)
